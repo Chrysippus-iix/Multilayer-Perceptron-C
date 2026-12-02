@@ -69,4 +69,4 @@ after training:
 
 ## Status
 
-Works. Learns XOR every time on all 30 seeds. The engine is done, scaling it to MNIST is just changing the three sizes and writing a loader, thats version 3.
+Works. Learns XOR every time on all 30 seeds. The engine is done, scaling it to MNIST is just changing the three sizes and writing a loader, thats [version 3](../v3).

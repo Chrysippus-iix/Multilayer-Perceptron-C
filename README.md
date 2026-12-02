@@ -37,9 +37,9 @@ Each version lives in its own folder with its own README. Im adding them one at 
 
 * [`v1/`](v1) **Version 1: original, raw manual version.** The first working one. Learns XOR, but every size is a hardcoded 2, and with only 2 hidden cells it gets stuck on 8 out of 30 random starts.
 * [`v2/`](v2) **Version 2: swapped, small changes.** Every hardcoded 2 swapped for a name (`INPUTS`, `HIDDEN`, `OUTPUTS`), 4 hidden cells, and the output layer can hold more than one cell. Stuck on 0 out of 30 random starts.
+* [`v3/`](v3) **Version 3: MNIST, reading handwritten digits.** The same engine scaled up to 784 / 32 / 10, plus a loader for the MNIST files. 95.41% on the 10000 test digits after 5 epochs.
 
 Coming next:
-* Version 3: MNIST, reading handwritten digits
 * Version 4: graphical interface done by AI
 
 ## Build
@@ -55,8 +55,10 @@ Same for version 2, just swap in `mlp_v2.c`. The `-lm` at the end matters, witho
 
 On Windows the same commands work with gcc from [MSYS2](https://www.msys2.org) or inside WSL.
 
+Version 3 needs the MNIST files in a `data` folder first, and builds with `-O2` so its fast. [Its README](v3#getting-the-data) has the download links and the exact steps.
+
 Every version folder has its own README with its build command and what it prints when it runs.
 
 ## Status
 
-Versions 1 and 2 are up and both learn XOR. The rest are written and getting cleaned up before they go in.
+Versions 1 and 2 learn XOR. Version 3 reads handwritten digits, 95.41% right on the real MNIST test set. Version 4 is written and getting cleaned up before it goes in.
