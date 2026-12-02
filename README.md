@@ -12,7 +12,7 @@ It is currently december 2026, and same as my other repos im using AI to assist 
 
 ## ⚠️SMALL DISCLAIMER
 
-Im very forgetful, i have terrible memory, so throughout the process i documented a lot in my own words using analogies. So you'll see a lot of comments in the code and a notes file, its just part of my process, kinda.
+Im very forgetful, i have terrible memory, so throughout the process i documented a lot in my own words using analogies. So you'll see a lot of comments in the code and a [notes file](notes.md), its just part of my process, kinda.
 
 Also, the AI part came last, not first. Long before translating any of this into code with AI, i went through these learning resources to get an idea and work out the key concepts by pen and paper in my personal notebook:
 
@@ -36,9 +36,9 @@ And backprop, passing the blame backward. The output cell gets blamed first beca
 Each version lives in its own folder with its own README. Im adding them one at a time.
 
 * [`v1/`](v1) **Version 1: original, raw manual version.** The first working one. Learns XOR, but every size is a hardcoded 2, and with only 2 hidden cells it gets stuck on 8 out of 30 random starts.
+* [`v2/`](v2) **Version 2: swapped, small changes.** Every hardcoded 2 swapped for a name (`INPUTS`, `HIDDEN`, `OUTPUTS`), 4 hidden cells, and the output layer can hold more than one cell. Stuck on 0 out of 30 random starts.
 
 Coming next:
-* Version 2: swapped, small changes
 * Version 3: MNIST, reading handwritten digits
 * Version 4: graphical interface done by AI
 
@@ -51,7 +51,7 @@ gcc -Wall -Wextra -o mlp_v1 mlp_v1.c -lm
 ./mlp_v1
 ```
 
-The `-lm` at the end matters, without it `exp()` wont link (its the math library).
+Same for version 2, just swap in `mlp_v2.c`. The `-lm` at the end matters, without it `exp()` wont link (its the math library).
 
 On Windows the same commands work with gcc from [MSYS2](https://www.msys2.org) or inside WSL.
 
@@ -59,4 +59,4 @@ Every version folder has its own README with its build command and what it print
 
 ## Status
 
-Version 1 is up and learns XOR. The rest are written and getting cleaned up before they go in.
+Versions 1 and 2 are up and both learn XOR. The rest are written and getting cleaned up before they go in.
